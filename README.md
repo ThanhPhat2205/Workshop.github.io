@@ -52,16 +52,15 @@ Tài liệu cài đặt Hugo chính thức:
 
 ## 4. Tải source code
 
-Mở PowerShell tại thư mục muốn lưu dự án và chạy:
+Mở PowerShell tại thư mục muốn lưu dự án và chạy (SSH):
 
 ```powershell
-git clone --recurse-submodules https://github.com/DanhTran406091/fcj-workshop-WEB_TranLeCongDanh.git
+git clone git@github.com:ThanhPhat2205/Workshop.github.io.git
 ```
 
 Di chuyển vào thư mục dự án:
 
-```powershell
-cd fcj-workshop-WEB_TranLeCongDanh
+```
 ```
 
 Dự án sử dụng Hugo theme dưới dạng Git submodule. Nếu đã clone repository nhưng thư mục `themes/hugo-theme-learn` bị trống, chạy:
@@ -109,7 +108,7 @@ Giữ Hugo chạy ở Terminal thứ nhất và thực hiện Git hoặc các l�
 ## 6. Cấu trúc thư mục
 
 ```text
-fcj-workshop-WEB_TranLeCongDanh/
+fcj-workshop-WEB_Nguyễn_Thanh_Phát/
 │
 ├── content/                         # Nội dung báo cáo
 │   ├── 1-Worklog/                   # Nhật ký công việc
@@ -518,4 +517,4 @@ Kiểm tra:
 
 Repository chính:
 
-<https://github.com/DanhTran406091/fcj-workshop-WEB_TranLeCongDanh>
+<https://github.com/ThanhPhat2205/Workshop.github.io>
