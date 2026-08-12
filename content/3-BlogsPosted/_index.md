@@ -6,24 +6,24 @@ chapter: false
 pre: " <b> 3. </b> "
 ---
 
-During the internship, my team members and I researched and shared the knowledge we gained about AWS services with the [AWS Study Group](https://www.facebook.com/groups/awsstudygroupfcj) community.
+During my internship at AWS, I worked with other team members to study, practice, and consolidate knowledge related to AWS. Part of this knowledge was shared through blog posts on the [AWS Study Group](https://www.facebook.com/groups/awsstudygroupfcj) community.
 
-Currently, our team has published the following blog post:
+Our team completed and published three blog posts covering the following main topics:
 
-### [Blog 1 - Live Auction: Building a Real-Time Auction Platform on AWS Serverless](3.1-Blog1/)
+### [Blog 1 - Live Auction: Building a Real-Time Auction Platform with AWS Serverless](3.1-Blog1/)
 
-This blog post presents the evolution of the **Live Auction** platform from an initial architecture using React/Vite, FastAPI, and MySQL into a serverless architecture on AWS. It explains how the system handles user authentication, concurrent bid requests, ordered bid processing, real-time auction updates, image storage, monitoring, and infrastructure deployment.
+This blog presents the process of designing the **Live Auction** system using a Serverless architecture on AWS. The content focuses on challenges specific to auction systems, such as handling multiple concurrent bids, providing real-time data updates, authenticating users, and managing the lifecycle of auction sessions.
 
-The architecture integrates **Amazon S3**, **Amazon CloudFront**, **Amazon Cognito**, **Amazon API Gateway**, **AWS Lambda**, **Amazon DynamoDB**, and **Amazon SQS FIFO**. The infrastructure is managed with **Terraform**, while AWS monitoring, backup, security, and CI/CD services support system deployment and operation.
+The architecture uses **Amazon S3**, **Amazon CloudFront**, **Amazon Cognito**, **Amazon API Gateway**, **AWS Lambda**, **Amazon DynamoDB**, and **Amazon SQS FIFO**. In addition, **Terraform** is used to define and deploy the Infrastructure, together with monitoring, backup, and CI/CD tools to support system operations.
 
 ### [Blog 2 - Lambda Scales Quickly, but the Database Does Not Scale the Same Way](3.2-Blog2/)
 
-This article analyzes database connection management when migrating a backend from a long-running model on **Amazon EC2 or containers** to an **AWS Lambda** architecture, while the data continues to be stored in **Amazon RDS for MySQL**.
+This blog focuses on the difference in scalability between **AWS Lambda** and the underlying database system. As Lambda creates multiple execution environments to handle an increasing number of requests, the number of database connections can also grow rapidly and place additional pressure on **Amazon RDS for MySQL**.
 
-It explains the risk of a sudden increase in database connections when Lambda scales in response to concurrent requests, especially near the end of an auction session. The article also introduces **Reserved Concurrency** and **Amazon RDS Proxy** as solutions for protecting the database, reusing connections, and reducing direct connection pressure on Amazon RDS.
+Based on this issue, the blog analyzes the role of **Reserved Concurrency** in controlling Lambda's scaling level and **Amazon RDS Proxy** in managing, sharing, and reusing database connections. The content emphasizes that when designing a Serverless system, it is necessary to consider the capacity and scalability of the entire system rather than focusing only on Lambda.
 
-### [Blog 3 - Optimizing Amazon S3 Storage Costs: Understanding Storage Classes and Lifecycle Policies](3.3-Blog3/)
+### [Blog 3 - Optimizing Storage Costs on Amazon S3: Storage Classes and Lifecycle Policies](3.3-Blog3/)
 
-This article introduces common **Amazon S3** storage classes, including S3 Standard, Standard-IA, One Zone-IA, and the S3 Glacier storage classes. It explains how to select an appropriate storage class based on access frequency, resiliency requirements, and data retrieval time.
+This blog explores how to manage data on **Amazon S3** based on access frequency and storage duration. It introduces Storage Classes such as **S3 Standard**, **S3 Standard-IA**, **S3 One Zone-IA**, and **S3 Glacier** classes, while also analyzing appropriate use cases for each option.
 
-The article also explains how to use an **S3 Lifecycle Policy** to automatically transition objects to lower-cost storage classes or delete them after their retention period expires. This allows the system to optimize storage costs without requiring a separate cron job or Lambda function.
+In addition to selecting the appropriate Storage Class, the blog explains how to use **S3 Lifecycle Policies** to automatically transition data to lower-cost storage classes or delete objects after a specified period. This approach helps reduce operating costs and minimizes the need for manual data management.

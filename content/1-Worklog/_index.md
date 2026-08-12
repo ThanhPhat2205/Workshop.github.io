@@ -6,26 +6,26 @@ chapter: false
 pre: " <b> 1. </b> "
 ---
 
-During my **eight-week internship at AWS**, I gradually became familiar with the company’s **office environment, working processes, and professional working style**.
+During my 8-week internship at AWS, I had the opportunity to experience a professional working environment within a real enterprise setting. This allowed me to gradually adapt to the corporate culture, methods of workplace collaboration, and professional standards.
 
-I had the opportunity to learn about and gain hands-on experience with services available on the **AWS Management Console**. I also participated in professional events to broaden my knowledge and gain practical experience.
+From the first few weeks, I was introduced to AWS and its cloud computing ecosystem while proactively learning about various services through the AWS Management Console. Alongside my learning process, I participated in professional activities, conducted hands-on exercises on the AWS platform, and exchanged knowledge with my team members.
 
-In addition, I collaborated with other members to form a team, develop a workshop, and complete an application project on the AWS platform. The internship helped me strengthen my technical knowledge, improve my teamwork and time-management skills, and develop a professional working style.
+During the project implementation phase, my team and I analyzed the requirements, designed the system architecture, selected appropriate AWS services, and implemented the necessary functionalities. In addition to application development, the team also prepared workshop materials to share the knowledge gained and the project's implementation process.
 
-During the eight-week internship, I completed the following main activities:
+Throughout the 8-week internship, I not only gained practical experience working with cloud computing technologies and services but also improved my teamwork, task allocation, problem-solving, and progress management skills. The work was carried out in the following stages:
 
-**Week 1:** [Became familiar with the office environment, working hours, and company processes; learned about the history and development of AWS.](1.1-week1/)
+Week 1: Joined and became familiar with the internship environment, learned about the corporate culture, regulations, working methods, and general information about AWS.
 
-**Week 2:** [Studied learning materials and completed fundamental lessons on commonly used AWS services.](1.2-week2/)
+Week 2: Became familiar with the AWS ecosystem through learning materials and studied the functions and purposes of fundamental cloud computing services.
 
-**Week 3:** [Practiced using the AWS Management Console and learned how to use, manage, and monitor the costs of AWS services.](1.3-week3/)
+Week 3: Performed hands-on exercises using the AWS Management Console while learning about resource management, activity monitoring, and cost control when using AWS services.
 
-**Week 4:** [Analyzed the project requirements, designed the system architecture, and selected suitable AWS services.](1.4-week4/)
+Week 4: Identified the project requirements, developed the system architecture plan, and evaluated AWS services suitable for the deployment requirements.
 
-**Week 5:** [Developed, integrated, and gradually completed the source code for the system’s main features.](1.5-week5/)
+Week 5: Developed and integrated the system components, implemented the main functionalities, and addressed issues that arose during the development process.
 
-**Week 6:** [Deployed the project on AWS and developed workshop content covering the system’s design, development, and deployment process.](1.6-week6/)
+Week 6: Deployed the system to the AWS environment, verified its operation, and collaborated with team members to develop workshop content for presenting the knowledge and implementation results.
 
-**Week 7:** [Tested the complete system, resolved outstanding issues, and conducted a final project review.](1.7-week7/)
+Week 7: Conducted functional testing, evaluated the overall system operation, fixed bugs, and adjusted components that required improvement before the presentation.
 
-**Week 8:** [Completed the project, finalized the workshop content, and prepared the internship report.](1.8-week8/)
+Week 8: Finalized the product and workshop, reviewed the achieved results, consolidated the knowledge gained during the internship, and completed the internship report.

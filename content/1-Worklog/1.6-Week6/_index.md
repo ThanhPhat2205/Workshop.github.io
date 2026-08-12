@@ -1,76 +1,58 @@
 ---
-title: "Worklog Week 6"
+
+title: "Week 6 Worklog"
 date: 2026-07-27
 weight: 6
 chapter: false
 pre: " <b> 1.6. </b> "
----
+----------------------
 
-### Duration:
+### Time:
 
 **From July 27, 2026 to July 31, 2026**
 
-### Objectives for Week 6:
+### Week 6 Objectives:
 
-* Prepare the AWS deployment environment.
-* Apply Terraform to manage infrastructure as code.
-* Create the Infrastructure directory structure.
-* Deploy the main serverless architecture components to AWS.
-* Integrate the application with the deployed AWS services.
-* Document the implementation process for the Workshop chapter.
+* Fully set up the environment required to deploy the system to AWS.
+* Become familiar with using Terraform to define and manage infrastructure.
+* Organize the Infrastructure directory in a way that is easy to manage and convenient for development.
+* Deploy the main components of the serverless architecture to the AWS environment.
+* Connect the application to the AWS resources after deployment.
+* Document the deployment process to support the development of Workshop materials.
 
-### Tasks completed:
+### Tasks Completed:
 
-| Day | Date | Tasks | Reference |
-| --- | --- | --- | --- |
-| Monday | 27/07/2026 | Prepared the deployment environment; installed and checked AWS CLI and Terraform; configured AWS credentials and the working Region. | <https://developer.hashicorp.com/terraform/tutorials/aws-get-started/install-cli> |
-| Tuesday | 28/07/2026 | Created the Infrastructure directory structure; defined the AWS Provider, input variables, resources, and output values in Terraform. | <https://developer.hashicorp.com/terraform/language> |
-| Wednesday | 29/07/2026 | Ran `terraform init` and `terraform plan`; validated the configuration, resolved errors, and reviewed the resources to be created. | <https://developer.hashicorp.com/terraform/cli/commands/init> |
-| Thursday | 30/07/2026 | Ran `terraform apply` to deploy AWS resources; reviewed IAM, Cognito, S3, CloudFront, Lambda, API Gateway, DynamoDB, and SQS FIFO. | <https://developer.hashicorp.com/terraform/cli/commands/apply> |
-| Friday | 31/07/2026 | Integrated the frontend and processing functions with the deployed AWS resources; documented commands, deployment steps, and results for the Workshop. | Team source code and deployment documentation |
+| Day       | Date       | Tasks Performed                                                                                                                                                                  | Reference Materials                                                                                            |
+| --------- | ---------- | -------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | -------------------------------------------------------------------------------------------------------------- |
+| Monday    | 27/07/2026 | Checked the development and deployment environment, installed AWS CLI and Terraform, and configured the authentication information and AWS Region used for the project.          | [Terraform AWS - Install CLI](https://developer.hashicorp.com/terraform/tutorials/aws-get-started/install-cli) |
+| Tuesday   | 28/07/2026 | Organized the Infrastructure directory and began writing Terraform configurations, including the AWS Provider, variables, resources, and outputs.                                | [Terraform Language](https://developer.hashicorp.com/terraform/language)                                       |
+| Wednesday | 29/07/2026 | Initialized Terraform using `terraform init`, generated an execution plan with `terraform plan`, reviewed the configuration, and resolved issues before deploying the resources. | [Terraform Init](https://developer.hashicorp.com/terraform/cli/commands/init)                                  |
+| Thursday  | 30/07/2026 | Deployed the Infrastructure using `terraform apply` and then verified AWS components such as IAM, Cognito, S3, CloudFront, Lambda, API Gateway, DynamoDB, and SQS FIFO.          | [Terraform Apply](https://developer.hashicorp.com/terraform/cli/commands/apply)                                |
+| Friday    | 31/07/2026 | Connected the frontend and backend processing components to the AWS infrastructure and documented the deployment steps, commands, and results to prepare the Workshop materials. | Team source code and deployment documentation                                                                  |
 
-### Results achieved in Week 6:
+### Results Achieved in Week 6:
 
-* Installed and verified the required development tools:
+* Successfully installed and verified the operation of the tools required for development and deployment:
 
-  * AWS CLI.
-  * Terraform.
-  * Git.
-  * Node.js and npm.
-  * Python and the required libraries.
+  * **AWS CLI**
+  * **Terraform**
+* Configured the working environment, AWS Region, and authentication information required for the project.
+* Created the **Infrastructure** directory structure and began managing AWS resources using Terraform.
+* Gained an understanding of the basic Terraform workflow:
 
-* Configured the working environment with the team’s AWS account.
-* Created the Infrastructure directory for managing Terraform code.
-* Defined the main Terraform components:
+  * `terraform init`: initializes the project and downloads the required providers.
+  * `terraform plan`: reviews and previews the expected changes to the Infrastructure.
+  * `terraform apply`: applies the configuration and creates or updates resources on AWS.
+* Deployed the main components of the project's architecture:
 
-  * AWS Provider.
-  * Input variables.
-  * Local values.
-  * Resources.
-  * Data sources.
-  * Output values.
-
-* Performed the infrastructure deployment workflow:
-
-  * `terraform init`.
-  * `terraform validate`.
-  * `terraform plan`.
-  * `terraform apply`.
-  * Resource verification through the AWS Management Console.
-
-* Performed the initial deployment of the following AWS services:
-
-  * **AWS IAM:** roles and permissions for AWS services.
-  * **Amazon Cognito:** user registration, authentication, and management.
-  * **Amazon S3:** frontend and static resource storage.
-  * **Amazon CloudFront:** frontend content distribution.
-  * **AWS Lambda:** serverless business logic execution.
-  * **Amazon API Gateway:** REST API endpoints.
-  * **API Gateway WebSocket:** real-time connections and updates.
-  * **Amazon DynamoDB:** auction and WebSocket connection data.
-  * **Amazon SQS FIFO:** ordered bid request processing.
-
-* Established the initial connection between the frontend and AWS APIs.
-* Retrieved Terraform outputs such as API endpoints, WebSocket endpoints, and the CloudFront address.
-* Documented the preparation, configuration, and deployment steps for Chapter 5 – Workshop.
-* Identified configuration and integration issues requiring further work in Week 7.
+  * **AWS IAM**
+  * **Amazon Cognito**
+  * **Amazon S3**
+  * **Amazon CloudFront**
+  * **AWS Lambda**
+  * **Amazon API Gateway**
+  * **Amazon DynamoDB**
+  * **Amazon SQS FIFO**
+* Verified the connectivity between the application source code and the AWS resources after the Infrastructure was provisioned.
+* Gained additional experience in troubleshooting configuration and deployment issues using Terraform.
+* Documented the deployment procedures, commands used, and actual results as a basis for developing the **Workshop** materials.

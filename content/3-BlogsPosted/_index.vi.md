@@ -6,24 +6,24 @@ chapter: false
 pre: " <b> 3. </b> "
 ---
 
-Trong quá trình thực tập, em cùng các thành viên trong nhóm nghiên cứu và chia sẻ những kiến thức đã học được về các dịch vụ AWS trên cộng đồng [AWS Study Group](https://www.facebook.com/groups/awsstudygroupfcj).
+Trong thời gian thực tập tại AWS, em cùng các thành viên trong nhóm đã tìm hiểu, thực hành và tổng hợp những kiến thức liên quan đến AWS. Một phần nội dung được chia sẻ dưới dạng các bài blog trên cộng đồng [AWS Study Group](https://www.facebook.com/groups/awsstudygroupfcj).
 
-Hiện tại, nhóm em đã thực hiện bài blog sau:
+Nhóm đã hoàn thành và đăng tải 3 bài viết với các chủ đề chính như sau:
 
-### [Blog 1 - Live Auction: Xây dựng nền tảng đấu giá thời gian thực trên AWS Serverless](3.1-Blog1/)
+### [Blog 1 - Live Auction: Xây dựng nền tảng đấu giá thời gian thực với AWS Serverless](3.1-Blog1/)
 
-Bài viết giới thiệu quá trình chuyển đổi hệ thống **Live Auction** từ mô hình React/Vite, FastAPI và MySQL ban đầu sang kiến trúc serverless trên AWS. Nội dung tập trung phân tích cách nhóm sử dụng các dịch vụ AWS để giải quyết bài toán xác thực tài khoản, xử lý yêu cầu đặt giá đồng thời, cập nhật trạng thái đấu giá theo thời gian thực và quản lý hạ tầng.
+Bài viết trình bày quá trình thiết kế hệ thống **Live Auction** theo kiến trúc Serverless trên AWS. Nội dung tập trung vào những vấn đề đặc thù của hệ thống đấu giá như xử lý nhiều lượt bid đồng thời, cập nhật dữ liệu theo thời gian thực, xác thực người dùng và quản lý vòng đời phiên đấu giá.
 
-Kiến trúc sử dụng **Amazon S3**, **Amazon CloudFront**, **Amazon Cognito**, **Amazon API Gateway**, **AWS Lambda**, **Amazon DynamoDB** và **Amazon SQS FIFO**. Hạ tầng được triển khai bằng **Terraform**, đồng thời kết hợp các dịch vụ giám sát, sao lưu và CI/CD nhằm nâng cao khả năng vận hành của hệ thống.
+Các dịch vụ được sử dụng gồm **Amazon S3**, **Amazon CloudFront**, **Amazon Cognito**, **Amazon API Gateway**, **AWS Lambda**, **Amazon DynamoDB** và **Amazon SQS FIFO**. Bên cạnh đó, **Terraform** được sử dụng để định nghĩa và triển khai Infrastructure, kết hợp với các công cụ giám sát, backup và CI/CD nhằm hỗ trợ quá trình vận hành.
 
 ### [Blog 2 - Lambda scale nhanh, nhưng Database không scale theo cùng cách](3.2-Blog2/)
 
-Bài viết phân tích vấn đề quản lý kết nối cơ sở dữ liệu khi chuyển backend từ mô hình chạy lâu dài trên **EC2 hoặc container** sang kiến trúc **AWS Lambda**, trong khi dữ liệu vẫn được lưu trữ trên **Amazon RDS for MySQL**.
+Bài viết tập trung vào sự khác biệt về khả năng mở rộng giữa **AWS Lambda** và hệ thống cơ sở dữ liệu phía sau. Khi Lambda tạo ra nhiều execution environment để đáp ứng lượng request tăng cao, số lượng database connection cũng có thể tăng nhanh và gây áp lực lên **Amazon RDS for MySQL**.
 
-Nội dung làm rõ nguy cơ số lượng kết nối tăng đột ngột khi Lambda mở rộng theo lượng yêu cầu đồng thời, đặc biệt trong thời điểm cuối phiên đấu giá. Bài viết đồng thời giới thiệu **Reserved Concurrency** và **Amazon RDS Proxy** như những giải pháp giúp bảo vệ cơ sở dữ liệu, tái sử dụng kết nối và giảm áp lực kết nối trực tiếp lên Amazon RDS.
+Từ vấn đề này, bài viết phân tích vai trò của **Reserved Concurrency** trong việc kiểm soát mức độ scale của Lambda và **Amazon RDS Proxy** trong việc quản lý, chia sẻ và tái sử dụng database connection. Qua đó, nội dung nhấn mạnh rằng khi thiết kế Serverless, cần xem xét khả năng chịu tải của toàn bộ hệ thống thay vì chỉ tập trung vào Lambda.
 
-### [Blog 3 - Tối ưu chi phí lưu trữ trên Amazon S3: Tìm hiểu về Storage Classes và Lifecycle Policy](3.3-Blog3/)
+### [Blog 3 - Tối ưu chi phí lưu trữ trên Amazon S3: Storage Classes và Lifecycle Policy](3.3-Blog3/)
 
-Bài viết giới thiệu các lớp lưu trữ phổ biến của **Amazon S3**, bao gồm S3 Standard, Standard-IA, One Zone-IA và các lớp S3 Glacier. Nội dung phân tích cách lựa chọn lớp lưu trữ phù hợp dựa trên tần suất truy cập, khả năng phục hồi và thời gian cần thiết để truy xuất dữ liệu.
+Bài viết tìm hiểu cách quản lý dữ liệu trên **Amazon S3** dựa trên nhu cầu truy cập và thời gian lưu trữ. Nội dung giới thiệu các Storage Classes như **S3 Standard**, **S3 Standard-IA**, **S3 One Zone-IA** và các lớp **S3 Glacier**, đồng thời phân tích trường hợp sử dụng phù hợp của từng loại.
 
-Bài viết đồng thời trình bày cách sử dụng **S3 Lifecycle Policy** để tự động chuyển object sang lớp lưu trữ có chi phí thấp hơn hoặc xóa dữ liệu khi hết thời hạn lưu giữ. Qua đó, hệ thống có thể tối ưu chi phí lưu trữ mà không cần xây dựng cron job hoặc Lambda Function riêng.
+Ngoài việc lựa chọn Storage Class, bài viết còn trình bày cách sử dụng **S3 Lifecycle Policy** để tự động chuyển dữ liệu sang các lớp lưu trữ có chi phí thấp hơn hoặc xóa object sau một khoảng thời gian nhất định. Đây là một phương án giúp giảm chi phí vận hành và hạn chế việc phải quản lý dữ liệu thủ công.

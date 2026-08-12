@@ -1,100 +1,88 @@
 ---
-title: "Self-evaluation"
+
+title: "Self-Assessment"
 date: 2026-08-09
 weight: 6
 chapter: false
 pre: " <b> 6. </b> "
----
+--------------------
 
-During my internship at **Amazon Web Services Vietnam Company Limited** from **June 22, 2026 to August 15, 2026**, I had the opportunity to experience a professional working environment, learn about the process of deploying systems on a cloud computing platform, and apply the knowledge acquired at university to the team's project.
+During my internship at **Amazon Web Services Vietnam Co., Ltd.** from **June 22, 2026 to August 15, 2026**, I had the opportunity to experience a professional working environment, learn how a system is built and deployed on a cloud computing platform, and apply my academic knowledge to the development of a project with my team members.
 
-During the first few weeks, I focused on learning the fundamentals of AWS, using the **AWS Management Console**, and exploring common service categories such as Compute, Storage, Database, Networking, and Security. This process provided me with the necessary foundation before participating in the design and deployment of the project.
+During the project, my team members and I developed **Live Auction** – an online auction platform consisting of a user-facing area and an administration system. The project was designed based on a **serverless** approach on AWS and used **Terraform** to define and manage infrastructure according to the **Infrastructure as Code** methodology.
 
-During the project implementation stage, I worked with the other team members to build **Live Auction**, an online auction platform that provides separate interfaces for users and administrators. The system was deployed using a serverless architecture on AWS, while Terraform was used to manage the infrastructure according to the Infrastructure as Code model.
-
-Through the project, I studied and practiced with the following services and tools:
+During the system development process, I had the opportunity to work with various AWS services and tools, including:
 
 * AWS IAM and Amazon Cognito.
 * Amazon S3 and Amazon CloudFront.
 * AWS Lambda.
 * Amazon API Gateway REST API.
-* API Gateway WebSocket.
+* Amazon API Gateway WebSocket.
 * Amazon DynamoDB.
 * Amazon SQS FIFO.
 * Terraform.
 * Git and GitHub.
 * Hugo and Markdown.
 
-In addition to participating in the project, I prepared weekly worklogs, developed the Workshop content with Hugo, collected supporting screenshots from the AWS Management Console, and wrote the internship report in both Vietnamese and English.
+During the internship, I also had the opportunity to participate in knowledge-sharing activities within the **AWS Study Group** community. The activities focused on several topics, such as deploying React/Vite applications on Amazon S3, managing connections between AWS Lambda and Amazon RDS, and learning how to optimize storage costs through S3 Storage Classes and Lifecycle Policies.
 
-I also participated in researching and sharing knowledge with the AWS Study Group community. The published articles covered deploying a React/Vite website on Amazon S3, managing connections between AWS Lambda and Amazon RDS, and optimizing storage costs with S3 Storage Classes and Lifecycle Policies.
+Through the entire process, I recognized that I had made progress in my ability to self-study, search for and select relevant resources, use AWS services, deploy infrastructure using Infrastructure as Code, manage source code, and create technical documentation. At the same time, the internship also helped me identify several areas for improvement, particularly communication skills, problem presentation, and experience in handling unexpected situations in real-world deployment environments.
 
-The internship helped me improve my ability to study independently, search for technical documentation, use AWS services, work with Infrastructure as Code, manage source code, and prepare technical documentation. I also realized that I still have limitations in communication, problem-solving, and practical system deployment experience.
+To gain a more objective view of my achievements, I evaluated my internship performance based on the following criteria:
 
-To provide an objective reflection of my internship, I evaluated myself according to the following criteria:
-
-| No. | Criterion                                    | Description                                                                                  | Good | Fair | Average |
-| --- | -------------------------------------------- | -------------------------------------------------------------------------------------------- | ---- | ---- | ------- |
-| 1   | **Professional knowledge and skills**        | Industry knowledge, application of knowledge in practice, tool proficiency, and work quality | ☐    | ✅    | ☐       |
-| 2   | **Learning ability**                         | Ability to acquire new knowledge and learn quickly                                           | ☐    | ✅    | ☐       |
-| 3   | **Initiative**                               | Ability to research independently and undertake tasks without waiting for instructions       | ✅    | ☐    | ☐       |
-| 4   | **Responsibility**                           | Ability to complete assigned work on time and maintain its quality                           | ✅    | ☐    | ☐       |
-| 5   | **Discipline**                               | Compliance with working hours, regulations, and working procedures                           | ✅    | ☐    | ☐       |
-| 6   | **Willingness to improve**                   | Willingness to receive feedback and improve personal performance                             | ✅    | ☐    | ☐       |
-| 7   | **Communication**                            | Ability to present ideas and report work clearly                                             | ☐    | ☐    | ✅       |
-| 8   | **Teamwork**                                 | Ability to collaborate effectively with colleagues and participate in team activities        | ☐    | ✅    | ☐       |
-| 9   | **Professional conduct**                     | Respect for colleagues, partners, and the working environment                                | ☐    | ✅    | ☐       |
-| 10  | **Problem-solving mindset**                  | Ability to identify problems, propose solutions, and demonstrate creativity                  | ☐    | ✅    | ☐       |
-| 11  | **Contribution to the project/organization** | Work effectiveness, improvement initiatives, and recognition from the team                   | ✅    | ☐    | ☐       |
-| 12  | **Overall evaluation**                       | General evaluation of the complete internship process                                        | ☐    | ✅    | ☐       |
+| No. | Criteria                                     | Description                                                                                                  | Good | Fair | Average |
+| --- | -------------------------------------------- | ------------------------------------------------------------------------------------------------------------ | ---- | ---- | ------- |
+| 1   | **Professional knowledge and skills**        | Level of understanding of specialized knowledge, ability to apply it to the project, and use technical tools | ☐    | ✅    | ☐       |
+| 2   | **Learning ability**                         | Ability to approach new technologies, proactively acquire knowledge, and adapt to job requirements           | ✅    | ☐    | ☐       |
+| 3   | **Proactiveness**                            | Initiative in conducting research, proposing approaches, and handling assigned tasks                         | ☐    | ✅    | ☐       |
+| 4   | **Sense of responsibility**                  | Level of seriousness, ability to follow assigned tasks, and complete work                                    | ✅    | ☐    | ☐       |
+| 5   | **Discipline**                               | Compliance with schedules, regulations, and requirements during the internship                               | ✅    | ☐    | ☐       |
+| 6   | **Willingness to improve**                   | Ability to receive feedback and proactively adjust areas that are not appropriate                            | ☐    | ✅    | ☐       |
+| 7   | **Communication**                            | Ability to communicate, present issues, and convey information in the workplace                              | ☐    | ✅    | ☐       |
+| 8   | **Teamwork**                                 | Ability to coordinate, support team members, and complete common tasks                                       | ☐    | ✅    | ☐       |
+| 9   | **Professional conduct**                     | Attitude, manner, and behavior in the working environment                                                    | ☐    | ☐    | ✅       |
+| 10  | **Problem-solving skills**                   | Ability to analyze causes, find solutions, and select appropriate approaches                                 | ☐    | ✅    | ☐       |
+| 11  | **Contribution to the project/organization** | Level of contribution to the product, documentation, and common team activities                              | ☐    | ✅    | ☐       |
+| 12  | **Overall**                                  | Overall assessment of knowledge, skills, attitude, and achievements                                          | ☐    | ✅    | ☐       |
 
 ## Strengths
 
-Through the internship, I identified the following strengths:
+Through the internship, I identified the following key strengths:
 
-* I proactively researched documentation and experimented with new technologies.
-* I was responsible for my assigned work and made every effort to complete it on schedule.
-* I remained persistent when identifying causes and resolving deployment problems.
-* I was willing to receive feedback and revise the report accordingly.
-* I was able to organize technical knowledge into instructional documentation.
-* I paid attention to security when using screenshots from the AWS Management Console.
-* I proactively collaborated and shared tasks with other team members.
-* I used Git and GitHub to manage, update, and integrate source code.
-* I completed the report content in both Vietnamese and English.
-* I contributed to the team's shared Workshop documentation.
+* A strong sense of responsibility toward assigned tasks.
+* The ability to persistently investigate the causes of errors during configuration and deployment.
+* Proactively receiving feedback from team members and adjusting my work when necessary.
+* The ability to coordinate effectively with team members during project development.
+* The ability to use Git and GitHub for version control and source code synchronization.
+* The ability to create documentation using Markdown and Hugo.
+* The ability to present technical content in both Vietnamese and English.
 
 ## Areas for Improvement
 
-In addition to the results achieved, I identified several areas that require further improvement:
+In addition to the achievements gained, I recognize that there are still several areas that require further improvement:
 
-* Develop deeper knowledge of AWS architecture, security, monitoring, and cost optimization.
-* Improve communication, idea presentation, and work-progress reporting skills.
-* Learn to ask clearer questions when encountering technical problems.
-* Improve my ability to analyze the root cause of a problem before selecting a solution.
-* Improve my ability to read technical documentation in English.
-* Gain more experience in system testing and handling practical situations.
-* Divide team responsibilities more clearly to avoid concentrating too much work near the end of the project.
-* Prepare a more detailed schedule for product development, testing, and report writing.
-* Learn more about CI/CD processes and system operation after deployment.
-* Practice presenting important information concisely while maintaining sufficient detail.
+* Improve communication and presentation skills when discussing technical issues.
+* Strengthen in-depth knowledge of AWS architecture, especially the ability to select appropriate services for specific problems.
+* Enhance knowledge of security, monitoring, logging, and cost optimization on AWS.
+* Practice describing problems concisely and systematically before seeking assistance.
+* Improve analytical thinking and the ability to identify the root causes of errors.
+* Improve the speed and comprehension of reading technical documentation in English.
+* Improve planning and time management between development, testing, and documentation tasks.
 
-## Development Plan After the Internship
+## Development Direction After the Internship
 
-After completing the internship, I plan to:
+After completing the internship, I plan to continue developing my career in the fields of Cloud and Backend Development. Some of my goals for the coming period include:
 
-* Review and organize the knowledge gained from the AWS services used in the project.
-* Gain more practical experience with Terraform and Infrastructure as Code.
-* Study serverless and event-driven architectures in greater depth.
-* Research system-monitoring approaches using Amazon CloudWatch.
-* Improve my understanding of IAM, data security, and the principle of least privilege.
-* Continue improving the Live Auction system when possible.
-* Practice deploying additional projects on AWS.
-* Continue sharing the knowledge I have gained with the community.
+* Systematize and consolidate my knowledge of the AWS services used in the project.
+* Continue practicing Terraform and infrastructure management methods based on Infrastructure as Code.
+* Gain a deeper understanding of serverless architecture and event-driven models.
+* Study how to use Amazon CloudWatch for system monitoring, logging, and analysis.
+* Continue participating in learning and knowledge-sharing activities within the AWS community.
 
-## Overall Evaluation
+## Overall Assessment
 
-Overall, the internship helped me better understand the process of building and deploying a practical system on AWS. I had the opportunity to combine knowledge of programming, cloud computing, Infrastructure as Code, source code management, teamwork, and technical documentation.
+In addition to professional knowledge, the internship also helped me better understand the importance of self-learning, proactively researching documentation, managing time, and communicating effectively during the work process.
 
-Although the results were not completely perfect and I still have several areas to improve, I completed the primary tasks, participated in building the team's product, and completed the internship report according to the requirements.
+Although I still have certain limitations in practical experience, presentation skills, and in-depth technical knowledge, I completed the main tasks assigned to me, participated in the development of the team's product, and completed the necessary documentation.
 
-I rate my overall internship performance as **Fair**. The internship has provided a foundation for me to continue improving my technical expertise, communication skills, problem-solving mindset, and professional working style.
+After the internship, I assess my overall performance as **Fair to Average**. I consider this internship an important stepping stone toward further strengthening my AWS knowledge, improving my software development capabilities, and gradually developing a more professional working style in a real-world environment.

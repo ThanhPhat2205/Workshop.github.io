@@ -12,28 +12,30 @@ pre: " <b> 1.2. </b> "
 
 ### Mục tiêu tuần 2:
 
-* Tìm hiểu các dịch vụ phổ biến trên nền tảng AWS.
-* Hiểu chức năng và trường hợp sử dụng cơ bản của từng dịch vụ.
-* Làm quen với giao diện và cách tìm kiếm dịch vụ trên AWS Management Console.
+* Khảo sát các dịch vụ AWS được sử dụng phổ biến trong quá trình phát triển và triển khai hệ thống.
+* Nắm được vai trò, đặc điểm và những tình huống sử dụng cơ bản của từng dịch vụ.
+* Làm quen với **AWS Management Console** và cách tra cứu, truy cập các dịch vụ trên nền tảng.
 
 ### Các công việc đã thực hiện:
 
-| Thứ | Ngày | Công việc | Nguồn tài liệu |
-| --- | --- | --- | --- |
-| Thứ Hai | 29/06/2026 | Tìm hiểu tổng quan về AWS Cloud, cơ sở hạ tầng toàn cầu và các nhóm dịch vụ chính. | [AWS Study Group](https://www.youtube.com/@AWSStudyGroup) |
-| Thứ Ba | 30/06/2026 | Tìm hiểu nhóm dịch vụ điện toán, bao gồm Amazon EC2 và AWS Lambda. | [AWS Compute Services](https://docs.aws.amazon.com/whitepapers/latest/aws-overview/compute-services.html) |
-| Thứ Tư | 01/07/2026 | Tìm hiểu các dịch vụ lưu trữ và cơ sở dữ liệu như Amazon S3, Amazon EBS, Amazon RDS và Amazon DynamoDB. | [Overview of Amazon Web Services](https://docs.aws.amazon.com/whitepapers/latest/aws-overview/amazon-web-services-cloud-platform.html) |
-| Thứ Năm | 02/07/2026 | Tìm hiểu các dịch vụ mạng và bảo mật cơ bản như Amazon VPC, Security Group và AWS IAM. | [AWS Networking Services](https://docs.aws.amazon.com/whitepapers/latest/aws-overview/networking-services.html) |
-| Thứ Sáu | 03/07/2026 | Làm quen với AWS Management Console; thực hành tìm kiếm, truy cập và xem thông tin của các dịch vụ đã học. | [AWS Management Console](https://console.aws.amazon.com/) |
+| Thứ     | Ngày       | Nội dung thực hiện                                                                                                                                | Tài liệu tham khảo                                                                                                                     |
+| ------- | ---------- | ------------------------------------------------------------------------------------------------------------------------------------------------- | -------------------------------------------------------------------------------------------------------------------------------------- |
+| Thứ Hai | 29/06/2026 | Nghiên cứu kiến trúc tổng thể của AWS Cloud, tìm hiểu cơ sở hạ tầng toàn cầu và cách AWS phân loại các nhóm dịch vụ.                              | [AWS Study Group](https://www.youtube.com/@AWSStudyGroup)                                                                              |
+| Thứ Ba  | 30/06/2026 | Khảo sát các dịch vụ thuộc nhóm Compute, tập trung tìm hiểu cách hoạt động và mục đích sử dụng của Amazon EC2 và AWS Lambda.                      | [AWS Compute Services](https://docs.aws.amazon.com/whitepapers/latest/aws-overview/compute-services.html)                              |
+| Thứ Tư  | 01/07/2026 | Tìm hiểu các giải pháp lưu trữ và quản lý dữ liệu, bao gồm Amazon S3, Amazon EBS, Amazon RDS và Amazon DynamoDB.                                  | [Overview of Amazon Web Services](https://docs.aws.amazon.com/whitepapers/latest/aws-overview/amazon-web-services-cloud-platform.html) |
+| Thứ Năm | 02/07/2026 | Nghiên cứu những thành phần cơ bản liên quan đến mạng và quản lý quyền truy cập, gồm Amazon VPC, Security Group và AWS IAM.                       | [AWS Networking Services](https://docs.aws.amazon.com/whitepapers/latest/aws-overview/networking-services.html)                        |
+| Thứ Sáu | 03/07/2026 | Thực hành trên AWS Management Console, tìm kiếm các dịch vụ đã nghiên cứu và quan sát những thông tin, tùy chọn cấu hình cơ bản của từng dịch vụ. | [AWS Management Console](https://console.aws.amazon.com/)                                                                              |
 
 ### Kết quả đạt được:
 
-* Hiểu tổng quan về nền tảng AWS và cơ sở hạ tầng điện toán đám mây.
-* Nắm được chức năng cơ bản của một số dịch vụ phổ biến:
-  * Amazon EC2 và AWS Lambda
-  * Amazon S3 và Amazon EBS
-  * Amazon RDS và Amazon DynamoDB
-  * Amazon VPC và AWS IAM
-* Phân biệt được các nhóm dịch vụ Compute, Storage, Database, Networking và Security.
-* Biết cách đăng nhập, tìm kiếm và truy cập dịch vụ trên AWS Management Console.
-* Có nền tảng kiến thức để bắt đầu thực hành với các dịch vụ AWS trong tuần tiếp theo.
+* Hình thành kiến thức tổng quan về AWS Cloud và mô hình cơ sở hạ tầng của nền tảng.
+* Hiểu được vai trò và mục đích sử dụng của một số dịch vụ AWS tiêu biểu:
+
+  * **Compute:** Amazon EC2, AWS Lambda
+  * **Storage:** Amazon S3, Amazon EBS
+  * **Database:** Amazon RDS, Amazon DynamoDB
+  * **Networking:** Amazon VPC
+  * **Security & Access Management:** AWS IAM
+* Có khả năng phân loại các dịch vụ dựa trên nhóm chức năng và nhu cầu sử dụng.
+* Làm quen với giao diện AWS Management Console và thực hiện được thao tác tìm kiếm, truy cập các dịch vụ cần thiết.
+* Xây dựng được kiến thức nền tảng để tiếp tục thực hành và triển khai tài nguyên AWS trong các tuần tiếp theo.

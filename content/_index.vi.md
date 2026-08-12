@@ -7,11 +7,12 @@ chapter: false
 
 # Báo cáo thực tập
 ### Thông tin sinh viên:
-&emsp; **Họ và tên:** Trần Lê Công Danh
+&emsp; **Họ và tên:** Nguyễn Thanh Phát
 
-&emsp; **Số điện thoại:** 0768884073
+&emsp; **Số điện thoại:** 0965439240
 
-&emsp; **Email:** [Danhcongtranle@gmail.com](mailto:Danhcongtranle@gmail.com)
+&emsp; **Email:** [pt9148426@gmail.com]
+(mailto:pt9148426@gmail.com)
 
 &emsp; **Trường:** Đại học Sài Gòn
 
@@ -23,7 +24,7 @@ chapter: false
 
 &emsp; **Thời gian thực tập:** Từ 12/06/2026 đến 15/08/2026
 
-![Ảnh đại diện của Trần Lê Công Danh](/images/avatar-aws.png)
+![Ảnh đại diện của Nguyễn Thanh Phát](/images/avt.jpg)
 
 
 

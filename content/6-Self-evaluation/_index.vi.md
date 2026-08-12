@@ -1,100 +1,87 @@
 ---
+
 title: "Tự đánh giá"
 date: 2026-08-09
 weight: 6
 chapter: false
 pre: " <b> 6. </b> "
----
+--------------------
 
-Trong thời gian thực tập tại **Công ty TNHH Amazon Web Services Việt Nam** từ ngày **22/06/2026 đến ngày 15/08/2026**, em đã có cơ hội tiếp cận môi trường làm việc thực tế, tìm hiểu quy trình triển khai hệ thống trên nền tảng điện toán đám mây và vận dụng những kiến thức đã học vào đồ án của nhóm.
+Trong khoảng thời gian thực tập tại ****Công ty TNHH Amazon Web Services Việt Nam**** từ ngày ****22/06/2026 đến ngày 15/08/2026****, em có cơ hội được tiếp xúc với môi trường làm việc chuyên nghiệp, tìm hiểu cách một hệ thống được xây dựng và triển khai trên nền tảng điện toán đám mây, đồng thời vận dụng kiến thức chuyên ngành vào quá trình phát triển đồ án cùng các thành viên trong nhóm.
 
-Trong những tuần đầu, em tập trung tìm hiểu tổng quan về AWS, cách sử dụng **AWS Management Console** và các nhóm dịch vụ phổ biến như Compute, Storage, Database, Networking và Security. Quá trình này giúp em xây dựng nền tảng kiến thức cần thiết trước khi tham gia thiết kế và triển khai đồ án.
+Trong quá trình thực hiện đồ án, em cùng các thành viên xây dựng hệ thống ****Live Auction**** – một nền tảng đấu giá trực tuyến bao gồm khu vực dành cho người dùng và hệ thống quản trị. Dự án được thiết kế theo định hướng **serverless** trên AWS, đồng thời sử dụng **Terraform** để khai báo và quản lý cơ sở hạ tầng theo phương pháp **Infrastructure as Code**.
 
-Trong giai đoạn thực hiện dự án, em cùng các thành viên trong nhóm xây dựng hệ thống **Live Auction** – nền tảng đấu giá trực tuyến gồm giao diện dành cho người dùng và giao diện dành cho quản trị viên. Hệ thống được triển khai theo kiến trúc serverless trên AWS và sử dụng Terraform để quản lý hạ tầng theo mô hình Infrastructure as Code.
-
-Thông qua đồ án, em đã tìm hiểu và thực hành với các dịch vụ, công cụ gồm:
+Trong quá trình phát triển hệ thống, em có cơ hội thực hành với nhiều dịch vụ và công cụ khác nhau, bao gồm:
 
 * AWS IAM và Amazon Cognito.
 * Amazon S3 và Amazon CloudFront.
 * AWS Lambda.
 * Amazon API Gateway REST API.
-* API Gateway WebSocket.
+* Amazon API Gateway WebSocket.
 * Amazon DynamoDB.
 * Amazon SQS FIFO.
 * Terraform.
 * Git và GitHub.
 * Hugo và Markdown.
 
-Bên cạnh việc tham gia thực hiện đồ án, em còn tổng hợp worklog theo từng tuần, xây dựng nội dung Workshop bằng Hugo, chuẩn bị hình ảnh minh họa từ AWS Management Console và viết báo cáo bằng cả tiếng Việt lẫn tiếng Anh.
+Trong thời gian thực tập, em cũng có cơ hội tham gia hoạt động chia sẻ kiến thức trong cộng đồng **AWS Study Group**. Các nội dung được thực hiện xoay quanh một số chủ đề như triển khai ứng dụng React/Vite trên Amazon S3, quản lý kết nối giữa AWS Lambda và Amazon RDS, cũng như tìm hiểu cách tối ưu chi phí lưu trữ thông qua S3 Storage Classes và Lifecycle Policy.
 
-Em cũng tham gia nghiên cứu và chia sẻ kiến thức trên cộng đồng AWS Study Group thông qua các bài viết về triển khai website React/Vite trên Amazon S3, quản lý kết nối giữa AWS Lambda và Amazon RDS, cũng như tối ưu chi phí lưu trữ bằng S3 Storage Classes và Lifecycle Policy.
+Qua toàn bộ quá trình trên, em nhận thấy bản thân đã có sự tiến bộ về khả năng tự học, tìm kiếm và chọn lọc tài liệu, sử dụng các dịch vụ AWS, triển khai hạ tầng bằng Infrastructure as Code, quản lý mã nguồn và xây dựng tài liệu kỹ thuật. Đồng thời, kỳ thực tập cũng giúp em nhận ra một số điểm còn hạn chế, đặc biệt là khả năng giao tiếp, cách trình bày vấn đề và kinh nghiệm xử lý những tình huống phát sinh trong môi trường triển khai thực tế.
 
-Quá trình thực tập giúp em cải thiện khả năng tự học, tìm kiếm tài liệu, sử dụng dịch vụ AWS, làm việc với Infrastructure as Code, quản lý mã nguồn và trình bày tài liệu kỹ thuật. Em cũng nhận thấy bản thân vẫn còn một số hạn chế về giao tiếp, tư duy xử lý vấn đề và kinh nghiệm triển khai hệ thống thực tế.
+Để có cái nhìn khách quan hơn về kết quả đạt được, em tự đánh giá quá trình thực tập dựa trên các tiêu chí sau:
 
-Để phản ánh khách quan quá trình thực tập, em tự đánh giá bản thân dựa trên các tiêu chí sau:
-
-| STT | Tiêu chí                            | Mô tả                                                                                            | Tốt | Khá | Trung bình |
-| --- | ----------------------------------- | ------------------------------------------------------------------------------------------------ | --- | --- | ---------- |
-| 1   | **Kiến thức và kỹ năng chuyên môn** | Hiểu biết về ngành, áp dụng kiến thức vào thực tế, kỹ năng sử dụng công cụ, chất lượng công việc | ☐   | ✅   | ☐          |
-| 2   | **Khả năng học hỏi**                | Tiếp thu kiến thức mới, học hỏi nhanh                                                            | ☐   | ✅   | ☐          |
-| 3   | **Chủ động**                        | Tự tìm hiểu, nhận nhiệm vụ mà không chờ chỉ dẫn                                                  | ✅   | ☐   | ☐          |
-| 4   | **Tinh thần trách nhiệm**           | Hoàn thành công việc đúng hạn, đảm bảo chất lượng                                                | ✅   | ☐   | ☐          |
-| 5   | **Kỷ luật**                         | Tuân thủ giờ giấc, nội quy, quy trình làm việc                                                   | ✅   | ☐   | ☐          |
-| 6   | **Tính cầu tiến**                   | Sẵn sàng nhận feedback và cải thiện bản thân                                                     | ✅   | ☐   | ☐          |
-| 7   | **Giao tiếp**                       | Trình bày ý tưởng, báo cáo công việc rõ ràng                                                     | ☐   | ☐   | ✅          |
-| 8   | **Hợp tác nhóm**                    | Làm việc hiệu quả với đồng nghiệp, tham gia nhóm                                                 | ☐   | ✅   | ☐          |
-| 9   | **Ứng xử chuyên nghiệp**            | Tôn trọng đồng nghiệp, đối tác, môi trường làm việc                                              | ☐   | ✅   | ☐          |
-| 10  | **Tư duy giải quyết vấn đề**        | Nhận diện vấn đề, đề xuất giải pháp, sáng tạo                                                    | ☐   | ✅   | ☐          |
-| 11  | **Đóng góp vào dự án/tổ chức**      | Hiệu quả công việc, sáng kiến cải tiến, ghi nhận từ team                                         | ✅   | ☐   | ☐          |
-| 12  | **Tổng thể**                        | Đánh giá chung về toàn bộ quá trình thực tập                                                     | ☐   | ✅   | ☐          |
+| STT | Tiêu chí                                | Mô tả                                                                                              | Tốt | Khá | Trung bình |
+| --- | --------------------------------------- | -------------------------------------------------------------------------------------------------- | --- | --- | ---------- |
+| 1   | ****Kiến thức và kỹ năng chuyên môn**** | Mức độ nắm bắt kiến thức chuyên ngành, khả năng vận dụng vào dự án và sử dụng các công cụ kỹ thuật | ☐   | ✅   | ☐          |
+| 2   | ****Khả năng học hỏi****                | Khả năng tiếp cận công nghệ mới, chủ động bổ sung kiến thức và thích nghi với yêu cầu công việc    | ✅   | ☐   | ☐          |
+| 3   | ****Chủ động****                        | Chủ động nghiên cứu, đề xuất cách thực hiện và xử lý công việc được giao                           | ☐   | ✅   | ☐          |
+| 4   | ****Tinh thần trách nhiệm****           | Mức độ nghiêm túc, khả năng theo sát nhiệm vụ và hoàn thành công việc                              | ✅   | ☐   | ☐          |
+| 5   | ****Kỷ luật****                         | Tuân thủ thời gian, quy định và các yêu cầu trong quá trình thực tập                               | ✅   | ☐   | ☐          |
+| 6   | ****Tính cầu tiến****                   | Khả năng tiếp nhận phản hồi và chủ động điều chỉnh những điểm chưa phù hợp                         | ☐   | ✅   | ☐          |
+| 7   | ****Giao tiếp****                       | Khả năng trao đổi, trình bày vấn đề và truyền đạt thông tin trong công việc                        | ☐   | ✅   | ☐          |
+| 8   | ****Hợp tác nhóm****                    | Khả năng phối hợp, hỗ trợ thành viên và hoàn thành nhiệm vụ chung                                  | ☐   | ✅   | ☐          |
+| 9   | ****Ứng xử chuyên nghiệp****            | Thái độ, tác phong và cách ứng xử trong môi trường làm việc                                        | ☐   | ☐   | ✅          |
+| 10  | ****Tư duy giải quyết vấn đề****        | Khả năng phân tích nguyên nhân, tìm hướng xử lý và lựa chọn giải pháp                              | ☐   | ✅   | ☐          |
+| 11  | ****Đóng góp vào dự án/tổ chức****      | Mức độ đóng góp vào sản phẩm, tài liệu và các hoạt động chung của nhóm                             | ☐   | ✅   | ☐          |
+| 12  | ****Tổng thể****                        | Đánh giá chung về kiến thức, kỹ năng, thái độ và kết quả đạt được                                  | ☐   | ✅   | ☐          |
 
 ## Điểm mạnh
 
-Qua quá trình thực tập, em nhận thấy bản thân có một số điểm mạnh sau:
+Qua quá trình thực tập, em nhận thấy bản thân có những ưu điểm nổi bật sau:
 
-* Có tinh thần chủ động tìm hiểu tài liệu và thử nghiệm các công nghệ mới.
-* Có trách nhiệm với công việc được giao và cố gắng hoàn thành đúng tiến độ.
-* Kiên trì trong quá trình tìm nguyên nhân và xử lý các lỗi khi triển khai.
-* Sẵn sàng tiếp nhận góp ý và điều chỉnh nội dung báo cáo.
-* Có khả năng tổng hợp kiến thức kỹ thuật thành tài liệu hướng dẫn.
-* Có ý thức bảo mật khi sử dụng hình ảnh từ AWS Management Console.
-* Chủ động phối hợp và chia sẻ công việc với các thành viên trong nhóm.
-* Có khả năng sử dụng Git và GitHub để quản lý, cập nhật và tổng hợp mã nguồn.
-* Hoàn thành nội dung báo cáo bằng cả tiếng Việt và tiếng Anh.
-* Đóng góp vào việc xây dựng tài liệu Workshop chung của nhóm.
+* Có tinh thần trách nhiệm đối với các nhiệm vụ được phân công.
+* Có khả năng kiên trì tìm hiểu nguyên nhân khi gặp lỗi trong quá trình cấu hình và triển khai.
+* Chủ động tiếp nhận phản hồi từ các thành viên và điều chỉnh công việc khi cần thiết.
+* Có khả năng phối hợp với các thành viên trong quá trình phát triển dự án.
+* Biết sử dụng Git và GitHub để quản lý phiên bản và đồng bộ mã nguồn.
+* Có khả năng xây dựng tài liệu bằng Markdown và Hugo.
+* Có thể trình bày nội dung kỹ thuật bằng cả tiếng Việt và tiếng Anh.
 
 ## Những nội dung cần cải thiện
 
-Bên cạnh những kết quả đã đạt được, em nhận thấy bản thân cần tiếp tục cải thiện các nội dung sau:
-
-* Nâng cao kiến thức chuyên sâu về kiến trúc AWS, bảo mật, giám sát và tối ưu chi phí.
-* Cải thiện khả năng giao tiếp, trình bày ý tưởng và báo cáo tiến độ công việc.
-* Rèn luyện cách đặt câu hỏi rõ ràng khi gặp vấn đề kỹ thuật.
-* Nâng cao tư duy phân tích nguyên nhân trước khi lựa chọn giải pháp.
-* Cải thiện khả năng đọc tài liệu kỹ thuật bằng tiếng Anh.
-* Tích lũy thêm kinh nghiệm kiểm thử hệ thống và xử lý các tình huống thực tế.
-* Phân chia công việc nhóm rõ ràng hơn để hạn chế việc dồn nhiều nội dung vào giai đoạn cuối.
-* Lập kế hoạch thời gian chi tiết hơn cho việc phát triển sản phẩm, kiểm thử và viết báo cáo.
-* Tìm hiểu sâu hơn về quy trình CI/CD và vận hành hệ thống sau khi triển khai.
-* Rèn luyện khả năng trình bày ngắn gọn nhưng vẫn đầy đủ các nội dung quan trọng.
+Bên cạnh những kết quả đã đạt được, em nhận thấy vẫn còn một số khía cạnh cần tiếp tục rèn luyện:
+* Cải thiện kỹ năng giao tiếp và trình bày khi trao đổi các vấn đề kỹ thuật.
+* Củng cố kiến thức chuyên sâu về kiến trúc AWS, đặc biệt là khả năng lựa chọn dịch vụ phù hợp với từng bài toán.
+* Nâng cao hiểu biết về bảo mật, monitoring, logging và tối ưu chi phí trên AWS.
+* Rèn luyện khả năng mô tả vấn đề một cách ngắn gọn, có cấu trúc trước khi tìm kiếm sự hỗ trợ.
+* Nâng cao tư duy phân tích và khả năng xác định nguyên nhân gốc rễ của lỗi.
+* Cải thiện tốc độ đọc hiểu tài liệu kỹ thuật bằng tiếng Anh.
+* Cải thiện việc lập kế hoạch và phân chia thời gian giữa phát triển, kiểm thử và hoàn thiện tài liệu.
 
 ## Hướng phát triển sau kỳ thực tập
 
-Sau khi kết thúc kỳ thực tập, em dự định tiếp tục:
+Sau khi hoàn thành kỳ thực tập, em định hướng tiếp tục phát triển theo hướng Cloud và Backend Development. Một số mục tiêu trong thời gian tới gồm:
 
-* Ôn tập và hệ thống lại kiến thức về các dịch vụ AWS đã sử dụng.
-* Thực hành thêm với Terraform và các mô hình Infrastructure as Code.
-* Tìm hiểu sâu hơn về kiến trúc serverless và event-driven.
-* Nghiên cứu các phương pháp giám sát hệ thống bằng Amazon CloudWatch.
-* Nâng cao kiến thức về IAM, bảo mật dữ liệu và nguyên tắc cấp quyền tối thiểu.
-* Tiếp tục cải thiện hệ thống Live Auction nếu có điều kiện.
-* Thực hành triển khai thêm các dự án trên AWS.
-* Tiếp tục chia sẻ những kiến thức đã học được với cộng đồng.
+* Hệ thống hóa lại kiến thức về những dịch vụ AWS đã sử dụng trong đồ án.
+* Tiếp tục thực hành Terraform và các phương pháp quản lý hạ tầng bằng Infrastructure as Code.
+* Tìm hiểu sâu hơn về kiến trúc serverless và mô hình event-driven.
+* Nghiên cứu cách sử dụng Amazon CloudWatch để giám sát, logging và phân tích hệ thống.
+* Tiếp tục tham gia các hoạt động học tập và chia sẻ kiến thức trong cộng đồng AWS.
 
 ## Đánh giá chung
 
-Nhìn chung, kỳ thực tập đã giúp em hiểu rõ hơn quy trình xây dựng và triển khai một hệ thống thực tế trên nền tảng AWS. Em đã có cơ hội kết hợp kiến thức về lập trình, điện toán đám mây, Infrastructure as Code, quản lý mã nguồn, làm việc nhóm và xây dựng tài liệu kỹ thuật.
+Bên cạnh kiến thức chuyên môn, quá trình thực tập còn giúp em nhận thức rõ hơn về tầm quan trọng của việc tự học, chủ động tìm hiểu tài liệu, quản lý thời gian và giao tiếp trong quá trình thực hiện công việc.
 
-Mặc dù kết quả đạt được chưa hoàn toàn hoàn hảo và bản thân vẫn còn nhiều nội dung cần cải thiện, em đã hoàn thành các nhiệm vụ chính, tham gia xây dựng sản phẩm của nhóm và hoàn thiện báo cáo thực tập theo yêu cầu.
+Mặc dù vẫn còn một số hạn chế về kinh nghiệm thực tế, khả năng trình bày và kiến thức chuyên sâu, em đã hoàn thành các nhiệm vụ chính được giao, tham gia vào quá trình xây dựng sản phẩm của nhóm và hoàn thiện các tài liệu cần thiết.
 
-Em tự đánh giá kết quả tổng thể của quá trình thực tập ở mức **Khá**. Đây là nền tảng để em tiếp tục rèn luyện chuyên môn, kỹ năng giao tiếp, tư duy giải quyết vấn đề và tác phong làm việc trong thời gian tới.
+Sau kỳ thực tập, em đánh giá kết quả tổng thể của bản thân ở mức ****Khá- trung bình****. Em xem đây là bước đệm quan trọng để tiếp tục củng cố kiến thức về AWS, nâng cao năng lực phát triển phần mềm và từng bước hình thành tác phong làm việc chuyên nghiệp hơn trong môi trường thực tế.

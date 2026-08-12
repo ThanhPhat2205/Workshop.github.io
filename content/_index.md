@@ -9,11 +9,11 @@ chapter: false
 # Internship Report
 
 ### Student Information:
-&emsp; **Full Name:** Tran Le Cong Danh
+&emsp; **Full Name:** Nguyen Thanh Phat
 
-&emsp; **Phone Number:** 0768884073 
+&emsp; **Phone Number:** 0965439240 
 
-&emsp; **Email:** Danhcongtranle@gmail.com
+&emsp; **Email:** pt9148426@gmail.com
 
 &emsp; **University:** Saigon University
 
@@ -25,7 +25,7 @@ chapter: false
 
 &emsp; **Internship Duration:** From 12/06/2026 to 15/08/2026
 
-![Your profile picture](/images/avatar-aws.png)
+![Your profile picture](/images/avt.jpg)
 
 ### Report Content
 

@@ -1,136 +1,291 @@
 ---
-title: "Event 1 - Cloud Architect x Meetup"
-date: 2026-07-11
-weight: 1
+
+title: "AgentForge Deep Dive – Day 1"
+date: 2026-07-21
+weight: 3
 chapter: false
-pre: " <b> 4.1. </b> "
----
+pre: " <b> 4.3. </b> "
+----------------------
 
-## Purpose of Participation
+# AgentForge Deep Dive – Day 1
 
-I attended the event to expand my knowledge of AWS, learn more about security considerations for AI-based systems, and gain practical insights into the AWS Certified Cloud Practitioner exam.
+## 1. Introduction to the Event
 
-The event also gave me an opportunity to observe how students collaborated, applied their AWS knowledge, and solved problems during a team-based competition.
+**AgentForge Deep Dive** is a workshop program focused on exploring and developing **Agentic AI** systems that can be applied in real-world environments. The program centers around **Amazon Bedrock AgentCore**, combining foundational knowledge with hands-on practical exercises.
 
-## Event Highlights
+![Event Overview](/images/4-EventParticipated/4.1-Event1/02_event.jpg)
 
-### 1. AWS Quest Final Round
+*AgentForge Deep Dive event poster*
 
-AWS Quest was a team-based activity organized as part of the event. On the first day, the contestants formed teams and answered multiple-choice questions related to AWS.
+The key difference between a conventional chatbot and an AI Agent lies in their ability to perform tasks. A chatbot mainly receives questions and generates responses based on the provided information, whereas an Agent can analyze objectives, develop plans, select appropriate tools, retrieve information, and perform the necessary actions to complete a task.
 
-The questions assessed their understanding of cloud computing, AWS services, and several basic usage scenarios. The teams with the highest results continued to the next round.
+![AgentForge Deep Dive Introduction](/images/4-EventParticipated/4.1-Event1/01-agentforge-introduction.png)
 
-I attended the second day of the program. Therefore, I watched the final round between the two remaining teams instead of participating directly in the competition.
+*Speakers introducing the AgentForge Deep Dive program*
 
-Through the final round, I observed:
+The program follows a combination of **theory and hands-on practice**. Participants are introduced to important concepts related to Agentic AI and then directly prepare the development environment, build an Agent, and explore how to deploy an Agent on AWS.
 
-* How team members discussed and agreed on their answers.
-* How contestants responded to questions under time pressure.
-* The importance of understanding fundamental AWS concepts.
-* The role of teamwork in solving technical problems.
+## 2. Overall Program Content
 
-The competition created an exciting atmosphere and motivated me to continue studying and practicing with AWS services.
+AgentForge Deep Dive is conducted over three days, with the content gradually expanding from fundamental concepts to deployment, optimization, and security of Agent systems.
 
-### 2. Security for AI Agents
+### Day 1 – Introduction to Agentic AI
 
-During the **Security for AI Agents** session, the speaker discussed important security considerations when developing and operating AI agents.
+The first day focuses on fundamental knowledge and the core components of Amazon Bedrock AgentCore, including:
 
-The session helped me understand that an AI agent should not only perform its intended functions correctly but should also be controlled in terms of permissions, input data, output data, and accessible resources.
+* An overview of Agentic AI and how an AI Agent operates.
+* Introduction to Amazon Bedrock AgentCore.
+* Exploring AgentCore Runtime, Gateway, and Identity.
+* Building a simple AI Agent.
+* Connecting an Agent to external tools and data sources.
+* Becoming familiar with the Agent deployment process on AWS.
 
-The speaker also presented a demonstration to show how an AI agent worked and the risks that could occur if the system was not appropriately configured, monitored, and protected.
+### Day 2 – Extending Agent Capabilities
 
-Some important points I learned included:
+According to the program roadmap, the second day focuses on components that help Agents operate more effectively in real-world environments:
 
-* An AI agent should receive only the permissions required for its tasks.
-* Unnecessary access to data and system resources should be restricted.
-* Passwords, API keys, and sensitive information should not be stored directly in source code.
-* The activities performed by an AI agent should be monitored.
-* AI-generated results should be reviewed before being used in important tasks.
+* AgentCore Memory.
+* AgentCore Evaluations.
+* AgentCore Observability.
+* AgentCore Registry.
+* AgentCore Tools.
+* Monitoring and evaluating Agent performance.
+* Using memory to improve personalization.
 
-The session helped me recognize that security should be considered from the system design stage, especially when developing applications that integrate AI.
+### Day 3 – DevOps and Security
 
-### 3. Inside the Exam: AWS Certified Cloud Practitioner
+The final day expands into topics related to operating and securing Agent systems:
 
-The **Inside the Exam: AWS Certified Cloud Practitioner** session provided an overview of the certification and practical advice for preparing for the exam.
+* Applying AgentCore to DevOps workflows.
+* Designing and developing Agentic Systems.
+* Using AgentCore Policy to control tool invocation.
+* Performing advanced hands-on labs.
 
-AWS Certified Cloud Practitioner is a foundational certification for individuals who want to learn about cloud computing and basic AWS services.
+During my participation in the program, I focused on completing **Day 1**. Therefore, the content of Day 2 and Day 3 was mainly introduced through the program roadmap and was not directly practiced by me.
 
-The session covered several topics, including:
+# 3. Fundamental Knowledge of Agentic AI
 
-* An overview of the AWS Certified Cloud Practitioner certification.
-* The main knowledge areas covered by the exam.
-* How to read and analyze exam questions.
-* How to eliminate unsuitable answers.
-* How to create a suitable study plan.
-* Common mistakes during exam preparation.
+## 3.1. The Concept of Agentic AI
 
-I also learned that earning a certification does not replace hands-on experience. Effective preparation should combine documentation, online lessons, practice questions, and hands-on experience with AWS Management Console.
+Agentic AI can be understood as a system that uses artificial intelligence to perform tasks with a certain level of autonomy. Instead of simply generating an answer to a prompt, an Agent can analyze a request, determine the necessary steps, use tools, and continue processing until the intended objective is achieved.
 
-The session gave me a clearer direction for studying and taking the AWS Certified Cloud Practitioner exam in the future. This certification can help me organize my foundational knowledge, strengthen my CV, and prepare for more advanced AWS certifications.
+A typical workflow begins when a user provides a goal. The Agent then analyzes the request, identifies the required information, selects appropriate tools, and performs each necessary step to produce the final result.
 
-## Knowledge and Skills Gained
+However, the level of autonomy of an Agent should be carefully considered based on each specific use case. For simple tasks, a fully autonomous Agent may not be necessary. In contrast, for more complex tasks, the ability to plan and use multiple tools can provide significant benefits.
 
-After participating in the event, I was able to:
+## 3.2. Basic Structure of an AI Agent
 
-* Understand more about team-based AWS knowledge competitions.
-* Recognize the importance of security in AI agent systems.
-* Identify basic risks related to permissions and sensitive information.
-* Gain an overview of the AWS Certified Cloud Practitioner certification.
-* Learn how to prepare a study plan for an AWS certification exam.
-* Improve my listening, note-taking, and information-summarizing skills.
+An AI Agent is generally built from multiple components that work together:
 
-## Event Experience
+* **Goal:** Defines the task or objective to be completed.
+* **LLM:** Handles language processing, reasoning, and decision-making.
+* **Tools:** Provide the ability to interact with APIs, services, or other systems.
+* **Memory:** Stores necessary information and context.
+* **Data:** Provides information required during processing.
+* **Actions:** Defines the operations that the Agent is allowed to perform.
+* **Observability:** Monitors the system's activities and status.
+* **Guardrails:** Establishes limitations to control the Agent's behavior.
+* **User Interaction:** Provides a means for users to communicate with the Agent.
 
-Cloud Architect x Meetup was a practical and valuable experience. Although I participated as an observer and attendee, the activities provided me with useful knowledge and new perspectives.
+Through this content, I realized that a language model is only one component of the overall AI Agent system. To deploy an Agent in a real-world environment, it is necessary to combine it with other components such as tools, data, memory, access permissions, and monitoring mechanisms.
 
-The AWS Quest final created an exciting atmosphere and demonstrated the value of foundational knowledge and teamwork. The Security for AI Agents session helped me better understand the importance of security in AI applications. The AWS Certified Cloud Practitioner session also provided useful guidance for my future learning and career development.
+## 3.3. Levels of AI Autonomy
 
-In addition to technical knowledge, I had an opportunity to meet people who shared an interest in AWS, observe how a technology event was organized, and experience a professional knowledge-sharing environment.
+One notable topic covered during the workshop was the classification of AI systems according to their level of autonomy:
 
-## Event Photos
+1. **Simple Assistants:** Perform simple requests, usually requiring only a single processing step.
+2. **Deterministic Agents:** Operate based on predefined processes or plans.
+3. **Autonomous Agents:** Can independently create plans and handle multi-step tasks.
+4. **Agentic Virtual Workers:** Can coordinate multiple Agents and perform tasks over extended periods.
 
-### Introduction of the AWS Quest Finalists
+The choice of autonomy level should not be based solely on technological capabilities. Business requirements, task importance, potential risks, and the ability to maintain control are also important factors that need to be considered.
 
-![The organizers introducing the AWS Quest finalist teams](/images/4-EventParticipated/4.1-Event1/01-finalist-introduction.png)
+## 3.4. Agent Loop
 
-*The organizers introduced the two teams that successfully passed the previous rounds and advanced to the AWS Quest final.*
+An Agent typically operates through an iterative loop rather than performing only a single reasoning step.
 
-### Team Discussion During the Final Round
+With **Strands Agents**, the basic workflow can be described as follows:
 
-![The finalist teams discussing their answers](/images/4-EventParticipated/4.1-Event1/02-aws-quest-final.png)
+1. The user provides a request to the Agent.
+2. The Agent sends the necessary information to the model.
+3. The model analyzes the request and determines the required action.
+4. If necessary, the model selects an appropriate tool.
+5. The Agent executes the selected tool.
+6. The result is returned to the model for further processing.
+7. The Agent repeats the process if additional information or actions are required.
+8. Once the task is completed, the Agent generates the final result for the user.
 
-*The team members discussed the questions, analyzed the available options, and agreed on their final answers during the AWS Quest final.*
+This helped me better understand the difference between an AI Agent and a simple chatbot. An Agent can perform multiple processing cycles, use tools, and rely on the results of previous steps to determine what to do next.
 
-### Award Presentation
+# 4. Amazon Bedrock AgentCore
 
-![The winning team receiving their awards](/images/4-EventParticipated/4.1-Event1/03-award-ceremony.png)
+## 4.1. The Role of an Agent Runtime Environment
 
-*The organizers announced the final result and presented awards to the winning team after the competition.*
+An AI Agent running only in a development environment does not yet satisfy all the requirements of a real-world system. When deployed for users, an Agent needs to be capable of:
 
-### Security for AI Agents Session
+* Executing source code.
+* Connecting to AI models.
+* Calling APIs and external tools.
+* Accessing data or Knowledge Bases.
+* Managing context and memory.
+* Controlling access permissions.
+* Monitoring activities and errors.
+* Handling an increasing number of requests.
 
-![The speaker presenting the Security for AI Agents session](/images/4-EventParticipated/4.1-Event1/04-security-ai-agents-session.png)
+**Amazon Bedrock AgentCore** provides a collection of components that address these requirements, ranging from running Agents to managing identity, tools, memory, and observability.
 
-*The speaker discussed AI agent capabilities and important security considerations when designing, deploying, and operating AI-based systems.*
+*Key components of Amazon Bedrock AgentCore*
 
-### AI Agent Live Demonstration
+Several components introduced during the workshop include:
 
-![Attendees participating in the AI agent demonstration](/images/4-EventParticipated/4.1-Event1/05-ai-agent-live-demo.png)
+* **AgentCore Runtime:** Provides an environment for deploying and running Agents.
+* **AgentCore Gateway:** Connects Agents to APIs and external tools.
+* **AgentCore Identity:** Manages identity and authentication.
+* **AgentCore Memory:** Supports storing and using context.
+* **AgentCore Observability:** Monitors Agent activities.
+* **AgentCore Evaluations:** Evaluates Agent quality and effectiveness.
+* **AgentCore Registry:** Manages Agents and related resources.
+* **AgentCore Policy:** Controls Agent permissions and actions.
+* **Browser and Code Interpreter:** Provide additional capabilities for interacting with browsers and executing code.
 
-*Students and interns were guided through the live demonstration and given an opportunity to experience the application introduced by the speaker.*
+## 4.2. AgentCore Runtime
 
-### AWS Certification Tips and Exam Preparation
+AgentCore Runtime is a component that provides an environment for deploying and running an Agent's source code.
 
-![The speaker sharing AWS certification tips](/images/4-EventParticipated/4.1-Event1/06-cloud-practitioner-tips.png)
+An Agent can be packaged and deployed to the Runtime, where it can receive and process requests within a managed environment. This helps separate the Agent's application logic from the infrastructure required to operate it.
 
-*The speaker introduced AWS certifications and shared helpful study methods, important considerations, and practical tips for preparing for the AWS Certified Cloud Practitioner exam.*
+The Runtime supports several communication methods, including:
 
-### Closing Group Photo
+* **HTTP:** Suitable for traditional request/response models.
+* **MCP:** Allows Agents to interact with tools through the Model Context Protocol.
+* **A2A:** Supports communication between Agents.
+* **AG-UI:** Supports communication between Agents and user interfaces.
 
-![Group photo after the Cloud Architect x Meetup event](/images/4-EventParticipated/4.1-Event1/07-meetup-group-photo.png)
+Supporting multiple protocols allows Runtime to be used in various architectures, ranging from a single Agent to systems consisting of multiple Agents and tools.
 
-*The organizers, speakers, students, and other attendees took a group photo after the Cloud Architect x Meetup event.*
+## 4.3. AgentCore Identity
 
-## Conclusion
+When an Agent needs to access external resources, authentication and authorization become particularly important. AgentCore Identity helps determine the identity used by an Agent when accessing those resources.
 
-The event helped me expand my knowledge of AWS, AI security, and certification preparation. It also allowed me to gain practical experience, strengthen my motivation for self-study, and identify the technical areas I should continue developing in the future.
+During the workshop, I was introduced to several authentication methods, including:
+
+* AWS Credentials and SigV4 signatures.
+* OAuth 2.0 for service-to-service communication.
+* OAuth 2.0 when an Agent acts on behalf of a user.
+* Amazon Cognito for user authentication.
+
+This approach helps reduce the need to store login credentials directly in source code and allows Agent access permissions to be controlled more clearly.
+
+## 4.4. AgentCore Gateway
+
+AgentCore Gateway acts as an intermediary between an Agent and the tools or APIs that the Agent needs to use.
+
+The Gateway can connect to various types of resources, such as:
+
+* REST APIs described using OpenAPI.
+* AWS Lambda.
+* MCP Servers.
+* Internal tools.
+* External APIs using API Keys or OAuth.
+
+The Gateway works together with AgentCore Identity to handle authentication information and access permissions. As a result, Agents can use external services without directly embedding sensitive information in the source code.
+
+# 5. Hands-on Lab
+
+After the theoretical session, I moved on to the **Hands-on Lab** to apply the knowledge covered during the workshop to a specific use case.
+
+The practical exercise used **Kiro** to support the development process and applied the **vibe coding** approach, in which developers describe requirements using natural language and use AI to assist with code generation, structure explanation, and problem solving.
+
+The main objective of the lab was to build a **Returns & Refunds Assistant** using **Strands Agents** together with **Amazon Bedrock AgentCore**.
+
+## 5.1. Environment Setup
+
+Before starting, the development environment needed to be installed and configured with several tools:
+
+| Tool          |     Minimum Version | Purpose                                        |
+| ------------- | ------------------: | ---------------------------------------------- |
+| Node.js       |                 20+ | Running the CLI and npm-based tools            |
+| Python        |               3.12+ | Developing the Agent and Lambda handler        |
+| AgentCore CLI |              Latest | Initializing, testing, and deploying the Agent |
+| AWS CDK       |                  V2 | Defining and deploying infrastructure          |
+| uv            |              Latest | Managing Python packages and environments      |
+| AWS CLI       |                  V2 | Working with AWS resources                     |
+| Kiro          | Appropriate version | Supporting AI-assisted development             |
+
+After installation, participants needed to verify the versions of the tools to ensure that the development environment met the requirements of the lab.
+
+AWS authentication credentials were also configured so that the Agent could interact with the required services. During the practical session, information such as Access Keys, Secret Access Keys, and Session Tokens needed to be protected and should not be directly included in the source code or repository.
+
+## 5.2. Kiro and the Vibe Coding Approach
+
+Kiro was used as a supporting tool throughout the application development process. Instead of starting the entire project by manually writing every part of the source code, developers could describe their requirements and allow AI to assist with the initial implementation.
+
+Some of the tasks Kiro can support include:
+
+* Creating the project structure.
+* Generating initial source code.
+* Recommending required packages.
+* Explaining the functionality of source code.
+* Helping identify and fix errors.
+* Suggesting prompts for the Agent.
+* Providing instructions for running and testing the application.
+
+Through the practical exercise, I found that this approach can significantly reduce the time required to build a prototype. However, AI-generated code still needs to be reviewed before use. Developers must understand the underlying logic, check dependencies, verify access permissions, and especially avoid including sensitive information in prompts or repositories.
+
+## 5.3. Building the Returns & Refunds Assistant
+
+After completing the setup process, I proceeded to build an AI Assistant designed to support situations related to **returns and refunds**.
+
+The basic workflow consists of:
+
+1. The user submits a question or describes a situation requiring assistance.
+2. The application sends the content to the Agent.
+3. The Agent uses a model through Amazon Bedrock.
+4. The model analyzes the request and determines an appropriate response.
+5. The Agent returns the result to the interface or terminal.
+6. The user can continue asking questions to maintain the interaction session.
+
+For example, a user can describe a product they want to return or ask about the conditions for receiving a refund. The Agent analyzes the information based on its configured instructions and provides an appropriate response.
+
+Through this practical exercise, I had the opportunity to observe more clearly how an Agent receives a request, processes information, and generates a response instead of simply using a language model in the traditional way.
+
+# 6. Insights into the Use of AI in Software Development
+
+One of the most practically valuable topics for me was the use of AI to support software development.
+
+During the practical session, AI was able to assist with various tasks, including:
+
+* Generating sample source code.
+* Explaining unfamiliar code.
+* Suggesting project structures.
+* Identifying possible causes of errors.
+* Assisting with documentation.
+* Recommending deployment steps.
+* Converting natural-language requirements into technical tasks.
+
+This demonstrates that AI can become an effective supporting tool in software development, particularly during prototype development or when handling repetitive tasks.
+
+However, I also realized that completely relying on AI can lead to problems if developers do not verify its output. Therefore, AI should be considered a **supporting tool**, while architectural decisions, source-code validation, security considerations, and final decisions should remain the responsibility of the developer.
+
+# 7. Results Achieved
+
+After completing **Day 1 – AgentForge Deep Dive**, I achieved the following results:
+
+* Gained an understanding of the fundamental concepts and characteristics of Agentic AI.
+* Understood the differences between traditional chatbots and AI Agents.
+* Learned about the common components of an Agent system.
+* Understood different levels of Agent autonomy and how to select an appropriate level.
+* Understood the Agent Loop and how Agents coordinate with models and tools.
+* Became familiar with Amazon Bedrock AgentCore.
+* Understood the roles of Runtime, Gateway, and Identity.
+* Learned how Agents can connect to APIs and external tools.
+* Became familiar with Strands Agents and AgentCore CLI.
+* Completed the development environment setup for the hands-on lab.
+* Used Kiro to support the application development process.
+* Practiced building a Returns & Refunds Assistant.
+* Gained additional experience using AI to support software development.
+* Developed a stronger awareness of the importance of source-code verification and security when using AI tools.
+
+Overall, Day 1 of AgentForge Deep Dive gave me a more practical understanding of how to build an AI Agent system rather than simply using a language model to generate responses. In particular, combining **Strands Agents**, **Amazon Bedrock AgentCore**, and AI-assisted development tools helped me better understand the process from building an Agent to preparing it for deployment in a real-world environment.
+
+:::
